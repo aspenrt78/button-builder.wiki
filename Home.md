@@ -1,26 +1,36 @@
-Welcome to the button-builder wiki!
-# Button Builder Documentation
+# Button Builder Wiki
 
-Welcome to the complete technical documentation for **Button Builder**, a Home
-Assistant utility for generating configuration for `custom:button-card`.
+Welcome to the **Button Builder** documentation! This visual designer helps you create beautiful button-card configurations for Home Assistant without writing YAML by hand.
 
-This documentation set is structured in low-level form, fully describing each
-configurable option, how the UI maps to YAML, and internal behaviors.
+## 🚀 Quick Links
 
-## Contents
+- [[Installation]]
+- [[Getting Started]]
+- [[Configuration Options]]
+- [[Style Presets]]
+- [[Actions & Interactions]]
+- [[Advanced Features]]
+- [[FAQ]]
 
-- [00 - Overview](00-Overview.md)
-- [01 - Entity](01-Entity.md)
-- [02 - Layout](02-Layout.md)
-- [03 - Icon](03-Icon.md)
-- [04 - Card Appearance](04-Card-Appearance.md)
-- [05 - Animations](05-Animations.md)
-- [06 - Actions](06-Actions.md)
-- [07 - Label](07-Label.md)
-- [08 - State Styles](08-State-Styles.md)
-- [09 - Templates](09-Templates.md)
-- [10 - Images](10-Images.md)
-- [11 - Advanced CSS](11-CSS-Advanced.md)
-- [12 - AI Builder](12-AI-Builder.md)
-- [13 - Integration](13-Integration.md)
-- [14 - YAML Reference](14-YAML-Reference.md)
+## ✨ Features
+
+- **Visual Designer** - Real-time preview as you configure
+- **80+ Style Presets** - One-click beautiful designs
+- **Magic Builder** - AI-powered button generation (requires Gemini API key)
+- **YAML Import/Export** - Import existing configs or copy generated YAML
+- **Entity Auto-Detection** - Automatically loads your Home Assistant entities
+- **Custom Fonts** - Use any Google Font
+- **Animations** - 18+ animation effects for cards and icons
+- **State-Based Styling** - Different looks for on/off states
+
+## 📋 Requirements
+
+- Home Assistant 2023.0 or newer
+- [button-card](https://github.com/custom-cards/button-card) custom card installed via HACS
+- A modern web browser
+
+## 🔗 Links
+
+- [GitHub Repository](https://github.com/aspenrt78/button-builder)
+- [Report Issues](https://github.com/aspenrt78/button-builder/issues)
+- [button-card Documentation](https://github.com/custom-cards/button-card)

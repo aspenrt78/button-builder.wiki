@@ -1,17 +1,17 @@
-# Button Builder Docs
+## Navigation
 
-- [Overview](00-Overview.md)
-- [Entity](01-Entity.md)
-- [Layout](02-Layout.md)
-- [Icon](03-Icon.md)
-- [Card Appearance](04-Card-Appearance.md)
-- [Animations](05-Animations.md)
-- [Actions](06-Actions.md)
-- [Label](07-Label.md)
-- [State Styles](08-State-Styles.md)
-- [Templates](09-Templates.md)
-- [Images](10-Images.md)
-- [Advanced CSS](11-CSS-Advanced.md)
-- [AI Builder](12-AI-Builder.md)
-- [Integration](13-Integration.md)
-- [YAML Reference](14-YAML-Reference.md)
+**Getting Started**
+- [[Home]]
+- [[Installation]]
+- [[Getting Started]]
+
+**Configuration**
+- [[Configuration Options]]
+- [[Style Presets]]
+- [[Actions and Interactions]]
+
+**Advanced**
+- [[Advanced Features]]
+
+**Help**
+- [[FAQ]]
