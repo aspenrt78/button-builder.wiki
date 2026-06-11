@@ -1,78 +1,91 @@
-﻿# Button Builder Wiki
+# Button Builder Wiki
 
-Welcome to the **Button Builder** documentation! This visual designer helps you create beautiful [button-card](https://github.com/custom-cards/button-card) configurations for Home Assistant without writing YAML by hand.
+Welcome to the **Button Builder** documentation! Button Builder is a visual design studio for Home Assistant dashboard cards. It gives you live-preview editors for two popular custom cards — no hand-written YAML required.
 
 ![Button Builder Interface](https://github.com/aspenrt78/button-builder/raw/main/assets/screenshot.png)
 
-##  Quick Links
+## The Two Builders
 
-| Getting Started | Configuration | Advanced |
-|-----------------|---------------|----------|
-| [[Installation]] | [[Configuration Options]] | [[Advanced Features]] |
-| [[Getting Started]] | [[Style Presets]] | [[Templates and Variables]] |
-| [[FAQ]] | [[Actions and Interactions]] | [[Troubleshooting]] |
+Button Builder adds **two separate panels** to your Home Assistant sidebar:
 
-##  Features
+| Panel | Generates YAML for | Requires |
+|-------|--------------------|----------|
+| **Button Card Builder** | [custom:button-card](https://github.com/custom-cards/button-card) | button-card (via HACS) |
+| **Bubble Card Builder** | [custom:bubble-card](https://github.com/Clooos/Bubble-Card) | Bubble Card (via HACS) |
+
+Each builder is purpose-built for its card type, with its own presets, options, and live preview.
+
+## Quick Links
+
+| Getting Started | Builders | Help |
+|-----------------|----------|------|
+| [[Installation]] | [[Configuration Options]] (button-card) | [[FAQ]] |
+| [[Getting Started]] | [[Bubble Card Builder]] | [[Troubleshooting]] |
+| [[Saving and Library]] | [[Style Presets]] | [[Advanced Features]] |
+| | [[Actions and Interactions]] | |
+
+## Features
 
 ### Visual Designer
-- **Real-time Preview** - See changes instantly as you configure
-- **Split-panel Interface** - Editor on left, live preview on right
-- **Responsive Preview** - Test how buttons look at different sizes
-- **Canvas Backgrounds** - Preview against different dashboard backgrounds
+- **Real-time Preview** — see changes instantly as you configure
+- **State Simulation** — preview how cards look in ON/OFF states
+- **Mobile-friendly** — responsive layout with bottom-tab navigation on phones
+- **Canvas Backgrounds** — preview against different dashboard backgrounds
+
+### Save & Library System
+- **Save your designs** with names, folders, and tags
+- **Search and organize** your saved cards
+- **Queue multiple cards** in one session and export together
+- **Export All** — back up your entire library as a YAML file
+- **Undo/Redo** — full history with Ctrl+Z / Ctrl+Y
+- See [[Saving and Library]] for details
 
 ### Style System
-- **80+ Style Presets** - Professionally designed one-click styles
-- **10 Categories** - Minimal, Glass, Neon, Gradient, 3D, Cyberpunk, Retro, Nature, Animated, Icon Styles
-- **Preset Tracking** - See which settings came from presets vs. your modifications
-- **State-Based Presets** - Different presets for ON/OFF states
+- **100+ button-card presets** across 10 categories — Minimal, Glass, Neon, Gradient, Cyberpunk, Retro, Nature, Animated, and more
+- **18 bubble-card presets** tailored to Bubble Card's design language
+- **Save your own presets** — turn any design into a reusable custom preset
+- **State-Based Presets** — different styling for ON/OFF states
 
-### AI-Powered
-- **Magic Builder** - Describe your button in plain English
-- **Gemini Integration** - Uses Google's Gemini AI (free API key)
-- **Smart Suggestions** - AI understands Home Assistant context
+### AI-Powered (Button Card Builder)
+- **Magic Builder** — describe your button in plain English
+- **Gemini Integration** — uses Google's Gemini AI (free API key, stored for the session only)
 
-### Customization
-- **Complete Control** - Every button-card option accessible
-- **Custom Fonts** - Google Fonts integration
-- **18+ Animations** - For cards and icons with triggers
-- **Templates** - JavaScript templates for dynamic content
-- **State Styles** - Conditional formatting based on entity state
+### Full Option Coverage
+- **button-card**: every documented option — templates, custom fields, state styles, lock, confirmation, tooltips, animations, grid layouts, and more
+- **bubble-card**: all 10 card types — Button, Separator, Pop-up, Cover, Media Player, Climate, Select, Calendar, Horizontal Buttons Stack, Empty Column — plus sub-buttons, styles, and modules
 
-### Integration
-- **YAML Import** - Paste existing button-card configs
-- **YAML Export** - Copy generated YAML to clipboard
-- **Entity Browser** - Browse and select your HA entities
-- **Dashboard Detection** - Load dashboard backgrounds for preview
+### YAML Import & Export
+- **Import** existing button-card or bubble-card YAML to edit visually
+- **Export** generated YAML with one click
+- **Entity Browser** — browse and select your HA entities with live states
 
-##  Requirements
+## Requirements
 
 | Requirement | Version | Notes |
 |-------------|---------|-------|
-| Home Assistant | 2023.0+ | Earlier versions may work but untested |
-| button-card | Latest | Install via HACS |
-| Browser | Modern | Chrome, Firefox, Safari, Edge |
+| Home Assistant | 2024.1+ | |
 | HACS | Any | For easy installation |
+| button-card | Latest | For the Button Card Builder output |
+| Bubble Card | Latest | For the Bubble Card Builder output |
+| Browser | Modern | Chrome, Firefox, Safari, Edge |
 
-##  Architecture
+## Architecture
 
 Button Builder consists of two parts:
 
-1. **Home Assistant Integration** - Registers the sidebar panel
-2. **React Frontend** - The visual editor interface
+1. **Home Assistant Integration** — registers the sidebar panels and serves the app
+2. **React Frontend** — the visual editor, running entirely in your browser
 
-The frontend runs entirely in your browser and communicates with Home Assistant via WebSocket for entity data.
+The frontend communicates with Home Assistant via WebSocket for entity data. It never modifies your HA configuration — you copy the generated YAML into your dashboard yourself.
 
-##  What's Generated
-
-Button Builder generates standard button-card YAML that works with the [custom-cards/button-card](https://github.com/custom-cards/button-card) project. All features are compatible with button-card's specification.
-
-##  Links
+## Links
 
 - [GitHub Repository](https://github.com/aspenrt78/button-builder)
 - [Report Issues](https://github.com/aspenrt78/button-builder/issues)
 - [button-card Documentation](https://github.com/custom-cards/button-card)
+- [Bubble Card Documentation](https://github.com/Clooos/Bubble-Card)
 - [Home Assistant Community](https://community.home-assistant.io/)
 
-##  Version History
+## Version History
 
 See the [Releases](https://github.com/aspenrt78/button-builder/releases) page for changelog and version history.

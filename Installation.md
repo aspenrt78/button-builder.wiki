@@ -4,9 +4,10 @@
 
 Before installing Button Builder, ensure you have:
 
-1. **Home Assistant** version 2023.0 or newer
+1. **Home Assistant** version 2024.1 or newer
 2. **HACS** (Home Assistant Community Store) installed
-3. **button-card** custom card installed via HACS
+3. **button-card** custom card installed via HACS (for the Button Card Builder)
+4. **Bubble Card** installed via HACS (optional — only needed for the Bubble Card Builder)
 
 ### Installing HACS (if needed)
 
@@ -61,7 +62,7 @@ Button Builder generates YAML for the button-card custom card:
 2. Click **+ Add Integration**
 3. Search for "Button Builder"
 4. Click to add it
-5. Button Builder will appear in your sidebar
+5. Two panels appear in your sidebar: **Button Card Builder** and **Bubble Card Builder**
 
 ---
 
@@ -98,7 +99,7 @@ config/
 
 1. Restart Home Assistant
 2. Add the integration via Settings  Devices & Services
-3. Button Builder will appear in your sidebar
+3. The **Button Card Builder** and **Bubble Card Builder** panels will appear in your sidebar
 
 ---
 
@@ -147,8 +148,8 @@ config/
 
 After installation, verify Button Builder is working:
 
-1. **Sidebar**: "Button Builder" should appear in the sidebar
-2. **Click it**: The visual editor should load
+1. **Sidebar**: "Button Card Builder" and "Bubble Card Builder" should appear in the sidebar
+2. **Click either one**: The visual editor should load
 3. **Check entities**: Your HA entities should be available in the Entity dropdown
 
 If you encounter issues, see the [[Troubleshooting]] page.

@@ -5,13 +5,18 @@
 - [[Installation]]
 - [[Getting Started]]
 
-**Configuration**
+**Button Card Builder**
 - [[Configuration Options]]
 - [[Style Presets]]
 - [[Actions and Interactions]]
-
-**Advanced**
 - [[Advanced Features]]
+
+**Bubble Card Builder**
+- [[Bubble Card Builder]]
+
+**Workflow**
+- [[Saving and Library]]
 
 **Help**
 - [[FAQ]]
+- [[Troubleshooting]]

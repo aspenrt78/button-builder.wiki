@@ -6,11 +6,11 @@ Frequently asked questions about Button Builder.
 
 ### What is Button Builder?
 
-Button Builder is a visual editor for creating Home Assistant `custom:button-card` configurations. Instead of writing YAML by hand, you use a GUI to design buttons and generate the configuration automatically.
+Button Builder is a visual editor for creating Home Assistant dashboard card configurations. It includes two builders — one for `custom:button-card` and one for `custom:bubble-card` — each available as its own sidebar panel. Instead of writing YAML by hand, you use a GUI to design cards and generate the configuration automatically.
 
 ### Does Button Builder require button-card?
 
-Yes. Button Builder generates YAML for the [custom:button-card](https://github.com/custom-cards/button-card) Lovelace component. You need button-card installed via HACS to use the generated buttons.
+The **Button Card Builder** generates YAML for [custom:button-card](https://github.com/custom-cards/button-card), so you need button-card installed via HACS to use its output. Likewise, the **Bubble Card Builder** requires [Bubble Card](https://github.com/Clooos/Bubble-Card) to be installed. You only need the card(s) whose builder you actually use.
 
 ### Is Button Builder free?
 
@@ -38,6 +38,8 @@ See [[Installation]] for detailed instructions.
 No, you can install manually by copying files to `custom_components/button_builder/`. However, HACS makes updates much easier.
 
 ### Why doesn't Button Builder appear in my sidebar?
+
+You should see two entries: **Button Card Builder** and **Bubble Card Builder**.
 
 After installation, you must restart Home Assistant. If it still doesn't appear, check:
 - HA logs for errors
@@ -83,10 +85,9 @@ See [[Troubleshooting#Preview Not Matching Dashboard]].
 
 ### How do I save my button designs?
 
-Button Builder saves your current config in browser storage. For permanent storage:
-- Copy the YAML and save to a text file
-- Use it directly in your dashboard
-- Multiple buttons can be saved in your dashboard YAML
+Use the built-in **Library**: click Save, give your design a name (plus optional folder and tags), and it's stored in your browser. You can search, load, duplicate, and delete saved designs, and **Export All** downloads your whole library as a YAML backup. See [[Saving and Library]].
+
+Note that the library lives in browser storage — it doesn't sync between devices, so export backups for anything important.
 
 ---
 
@@ -98,7 +99,7 @@ Magic Builder is an AI-powered feature that generates button configurations from
 
 ### Do I need an API key for Magic Builder?
 
-Yes, Magic Builder uses Google's Gemini AI. You need a free API key from [Google AI Studio](https://aistudio.google.com/).
+Yes, Magic Builder uses Google's Gemini AI. You need a free API key from [Google AI Studio](https://aistudio.google.com/). The key is kept in **session storage only** — it's cleared when you close the tab and is never sent anywhere except to Google's API.
 
 ### What are presets?
 
@@ -106,7 +107,7 @@ Presets are pre-designed button styles. Apply a preset to instantly style your b
 
 ### Can I create my own presets?
 
-Not directly in the UI yet. You can save your designs as YAML snippets for reuse.
+Yes! In the Button Card Builder, save any design as a custom preset — it appears in the preset panel under the **Custom** category. You can also save full designs to the [[Saving and Library|Library]].
 
 ### What is "Color Type"?
 
@@ -134,11 +135,11 @@ Templates are JavaScript code that dynamically change button properties based on
 
 ### Does it work on mobile?
 
-Yes, but the editor is designed for desktop use. Mobile editing works but may be cramped.
+Yes. Both builders have a dedicated mobile layout with bottom-tab navigation (Preview / Configure / YAML), so editing on a phone is fully supported.
 
 ### Which Home Assistant versions?
 
-Button Builder requires Home Assistant 2023.1 or newer.
+Button Builder requires Home Assistant 2024.1 or newer.
 
 ### Does it work with Home Assistant Cloud?
 
@@ -159,10 +160,6 @@ Yes, but each device/browser has its own separate configuration. Copy YAML to tr
 ### Does Button Builder modify my HA configuration?
 
 No. Button Builder only generates YAML that you manually copy to your dashboard. It doesn't modify any Home Assistant files directly.
-
-### Why does the browser console show a Tailwind warning?
-
-Button Builder uses Tailwind CSS via CDN in development mode, which triggers a console warning. This is expected and doesn't affect functionality.
 
 ### Can I contribute to Button Builder?
 
