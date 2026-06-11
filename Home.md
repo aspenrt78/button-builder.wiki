@@ -1,17 +1,18 @@
 # Button Builder Wiki
 
-Welcome to the **Button Builder** documentation! Button Builder is a visual design studio for Home Assistant dashboard cards. It gives you live-preview editors for two popular custom cards — no hand-written YAML required.
+Welcome to the **Button Builder** documentation! Button Builder is a visual design studio for Home Assistant dashboard cards. It gives you live-preview editors for three card types — no hand-written YAML required.
 
 ![Button Builder Interface](https://github.com/aspenrt78/button-builder/raw/main/assets/screenshot.png)
 
-## The Two Builders
+## The Three Builders
 
-Button Builder adds **two separate panels** to your Home Assistant sidebar:
+Button Builder adds **three separate panels** to your Home Assistant sidebar:
 
 | Panel | Generates YAML for | Requires |
 |-------|--------------------|----------|
 | **Button Card Builder** | [custom:button-card](https://github.com/custom-cards/button-card) | button-card (via HACS) |
 | **Bubble Card Builder** | [custom:bubble-card](https://github.com/Clooos/Bubble-Card) | Bubble Card (via HACS) |
+| **Tile Card Builder** | Home Assistant's built-in Tile card | Nothing extra |
 
 Each builder is purpose-built for its card type, with its own presets, options, and live preview.
 
@@ -21,7 +22,8 @@ Each builder is purpose-built for its card type, with its own presets, options, 
 |-----------------|----------|------|
 | [[Installation]] | [[Configuration Options]] (button-card) | [[FAQ]] |
 | [[Getting Started]] | [[Bubble Card Builder]] | [[Troubleshooting]] |
-| [[Saving and Library]] | [[Style Presets]] | [[Advanced Features]] |
+| [[Saving and Library]] | [[Tile Card Builder]] | [[Advanced Features]] |
+| | [[Style Presets]] | |
 | | [[Actions and Interactions]] | |
 
 ## Features
@@ -43,6 +45,7 @@ Each builder is purpose-built for its card type, with its own presets, options, 
 ### Style System
 - **100+ button-card presets** across 10 categories — Minimal, Glass, Neon, Gradient, Cyberpunk, Retro, Nature, Animated, and more
 - **18 bubble-card presets** tailored to Bubble Card's design language
+- **12 tile-card presets** for common entity setups
 - **Save your own presets** — turn any design into a reusable custom preset
 - **State-Based Presets** — different styling for ON/OFF states
 
@@ -53,9 +56,10 @@ Each builder is purpose-built for its card type, with its own presets, options, 
 ### Full Option Coverage
 - **button-card**: every documented option — templates, custom fields, state styles, lock, confirmation, tooltips, animations, grid layouts, and more
 - **bubble-card**: all 10 card types — Button, Separator, Pop-up, Cover, Media Player, Climate, Select, Calendar, Horizontal Buttons Stack, Empty Column — plus sub-buttons, styles, and modules
+- **tile card**: all 37+ features with sub-option editors, all 6 action slots, grid layout options
 
 ### YAML Import & Export
-- **Import** existing button-card or bubble-card YAML to edit visually
+- **Import** existing button-card, bubble-card, or tile card YAML to edit visually
 - **Export** generated YAML with one click
 - **Entity Browser** — browse and select your HA entities with live states
 
@@ -67,13 +71,14 @@ Each builder is purpose-built for its card type, with its own presets, options, 
 | HACS | Any | For easy installation |
 | button-card | Latest | For the Button Card Builder output |
 | Bubble Card | Latest | For the Bubble Card Builder output |
+| Tile card | Built into HA | No install needed for the Tile Card Builder |
 | Browser | Modern | Chrome, Firefox, Safari, Edge |
 
 ## Architecture
 
 Button Builder consists of two parts:
 
-1. **Home Assistant Integration** — registers the sidebar panels and serves the app
+1. **Home Assistant Integration** — registers the three sidebar panels and serves the app
 2. **React Frontend** — the visual editor, running entirely in your browser
 
 The frontend communicates with Home Assistant via WebSocket for entity data. It never modifies your HA configuration — you copy the generated YAML into your dashboard yourself.

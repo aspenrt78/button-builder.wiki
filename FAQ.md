@@ -6,11 +6,11 @@ Frequently asked questions about Button Builder.
 
 ### What is Button Builder?
 
-Button Builder is a visual editor for creating Home Assistant dashboard card configurations. It includes two builders — one for `custom:button-card` and one for `custom:bubble-card` — each available as its own sidebar panel. Instead of writing YAML by hand, you use a GUI to design cards and generate the configuration automatically.
+Button Builder is a visual editor for creating Home Assistant dashboard card configurations. It includes three builders — for `custom:button-card`, `custom:bubble-card`, and HA's built-in Tile card — each available as its own sidebar panel. Instead of writing YAML by hand, you use a GUI to design cards and generate the configuration automatically.
 
 ### Does Button Builder require button-card?
 
-The **Button Card Builder** generates YAML for [custom:button-card](https://github.com/custom-cards/button-card), so you need button-card installed via HACS to use its output. Likewise, the **Bubble Card Builder** requires [Bubble Card](https://github.com/Clooos/Bubble-Card) to be installed. You only need the card(s) whose builder you actually use.
+The **Button Card Builder** generates YAML for [custom:button-card](https://github.com/custom-cards/button-card), so you need button-card installed via HACS to use its output. Likewise, the **Bubble Card Builder** requires [Bubble Card](https://github.com/Clooos/Bubble-Card). The **Tile Card Builder** needs nothing extra — the Tile card is built into Home Assistant. You only need the card(s) whose builder you actually use.
 
 ### Is Button Builder free?
 
@@ -39,7 +39,7 @@ No, you can install manually by copying files to `custom_components/button_build
 
 ### Why doesn't Button Builder appear in my sidebar?
 
-You should see two entries: **Button Card Builder** and **Bubble Card Builder**.
+You should see three entries: **Button Card Builder**, **Bubble Card Builder**, and **Tile Card Builder**.
 
 After installation, you must restart Home Assistant. If it still doesn't appear, check:
 - HA logs for errors

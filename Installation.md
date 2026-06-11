@@ -62,7 +62,7 @@ Button Builder generates YAML for the button-card custom card:
 2. Click **+ Add Integration**
 3. Search for "Button Builder"
 4. Click to add it
-5. Two panels appear in your sidebar: **Button Card Builder** and **Bubble Card Builder**
+5. Three panels appear in your sidebar: **Button Card Builder**, **Bubble Card Builder**, and **Tile Card Builder**
 
 ---
 
@@ -99,7 +99,7 @@ config/
 
 1. Restart Home Assistant
 2. Add the integration via Settings  Devices & Services
-3. The **Button Card Builder** and **Bubble Card Builder** panels will appear in your sidebar
+3. The **Button Card Builder**, **Bubble Card Builder**, and **Tile Card Builder** panels will appear in your sidebar
 
 ---
 
@@ -148,8 +148,8 @@ config/
 
 After installation, verify Button Builder is working:
 
-1. **Sidebar**: "Button Card Builder" and "Bubble Card Builder" should appear in the sidebar
-2. **Click either one**: The visual editor should load
+1. **Sidebar**: "Button Card Builder", "Bubble Card Builder", and "Tile Card Builder" should appear in the sidebar
+2. **Click any of them**: The visual editor should load
 3. **Check entities**: Your HA entities should be available in the Entity dropdown
 
 If you encounter issues, see the [[Troubleshooting]] page.

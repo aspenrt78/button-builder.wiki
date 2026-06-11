@@ -14,6 +14,9 @@
 **Bubble Card Builder**
 - [[Bubble Card Builder]]
 
+**Tile Card Builder**
+- [[Tile Card Builder]]
+
 **Workflow**
 - [[Saving and Library]]
 

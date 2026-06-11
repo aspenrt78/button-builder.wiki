@@ -7,7 +7,7 @@ Common issues and solutions for Button Builder.
 ### Button Builder Not Showing in Sidebar
 
 **Symptoms:**
-- No "Button Card Builder" / "Bubble Card Builder" entries in sidebar after installation
+- No "Button Card Builder" / "Bubble Card Builder" / "Tile Card Builder" entries in sidebar after installation
 - Panel URL returns 404
 
 **Solutions:**
