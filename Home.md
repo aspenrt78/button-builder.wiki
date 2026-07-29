@@ -2,6 +2,8 @@
 
 Button Builder is a visual Home Assistant editor for creating `custom:button-card` YAML without hand-writing the full configuration.
 
+![Button Builder v3 workbench with the Holographic preset and live preview](images/button-builder-workbench.png)
+
 > **Current release: 3.0.3** — This maintenance release restores animated
 > preset backgrounds when ON/OFF state appearances are merged.
 
