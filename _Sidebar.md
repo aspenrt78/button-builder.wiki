@@ -13,4 +13,5 @@
 - [[Advanced Features]]
 
 **Help**
+- [[Credits]]
 - [[FAQ]]
