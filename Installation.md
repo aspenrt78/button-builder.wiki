@@ -1,155 +1,69 @@
-﻿# Installation
+# Installation
 
 ## Prerequisites
 
-Before installing Button Builder, ensure you have:
+1. **Home Assistant** - Version 2024.1.0 or newer
+2. **button-card** - Install via HACS first:
+   - Open HACS → Frontend → Search "button-card" → Install
 
-1. **Home Assistant** version 2024.1 or newer
-2. **HACS** (Home Assistant Community Store) installed
-3. **button-card** custom card installed via HACS (for the Button Card Builder)
-4. **Bubble Card** installed via HACS (optional — only needed for the Bubble Card Builder)
+## Installation Methods
 
-### Installing HACS (if needed)
+### Method 1: HACS (Recommended)
 
-If you don't have HACS installed:
-
-1. Visit [hacs.xyz](https://hacs.xyz/)
-2. Follow the installation instructions
-3. Restart Home Assistant
-4. Configure HACS in the UI
-
-### Installing button-card (if needed)
-
-Button Builder generates YAML for the button-card custom card:
-
-1. Open HACS  Frontend
-2. Click **+ Explore & Download Repositories**
-3. Search for "button-card"
-4. Click **Download**
-5. Restart Home Assistant
-
----
-
-## Method 1: HACS (Recommended)
-
-### Step 1: Add Custom Repository
-
-1. Open Home Assistant
-2. Go to **HACS**  **Integrations**
-3. Click the **** menu (top right)
-4. Select **Custom repositories**
-5. Add the repository:
-   - **Repository**: `https://github.com/aspenrt78/button-builder`
-   - **Category**: Integration
-6. Click **Add**
-
-### Step 2: Install Button Builder
-
-1. Search for "Button Builder" in HACS Integrations
-2. Click on **Button Builder**
-3. Click **Download**
-4. Select the latest version
+1. Open HACS in Home Assistant
+2. Go to **Integrations**
+3. Click the **+** button
+4. Search for "Button Builder"
 5. Click **Download**
+6. Restart Home Assistant
+7. Go to **Settings → Devices & Services → Add Integration**
+8. Search for "Button Builder"
+9. Click to add
 
-### Step 3: Restart Home Assistant
+### Method 2: Manual Installation
 
-1. Go to **Settings**  **System**  **Restart**
-2. Click **Restart** and wait for HA to come back up
-
-### Step 4: Add the Integration
-
-1. Go to **Settings**  **Devices & Services**
-2. Click **+ Add Integration**
-3. Search for "Button Builder"
-4. Click to add it
-5. Three panels appear in your sidebar: **Button Card Builder**, **Bubble Card Builder**, and **Tile Card Builder**
-
----
-
-## Method 2: Manual Installation
-
-### Step 1: Download
-
-Download the latest release from [GitHub Releases](https://github.com/aspenrt78/button-builder/releases).
-
-### Step 2: Extract Files
-
-Extract the `button_builder` folder to your Home Assistant config directory:
-
-`
-/config/custom_components/button_builder/
-`
-
-Your directory structure should look like:
-`
-config/
- custom_components/
-    button_builder/
-        __init__.py
-        manifest.json
-        config_flow.py
-        strings.json
-        www/
-            index.html
-            index.js
-            index.css
-`
-
-### Step 3: Restart and Configure
-
-1. Restart Home Assistant
-2. Add the integration via Settings  Devices & Services
-3. The **Button Card Builder**, **Bubble Card Builder**, and **Tile Card Builder** panels will appear in your sidebar
-
----
-
-## Updating
-
-### Via HACS
-
-1. Open HACS  Integrations
-2. Find Button Builder
-3. If an update is available, click **Update**
-4. Restart Home Assistant
-5. **Hard refresh your browser** (Ctrl+Shift+R / Cmd+Shift+R)
-
-### Manual Update
-
-1. Download the latest release
-2. Replace the `custom_components/button_builder` folder
+1. Download the latest release from [GitHub](https://github.com/aspenrt78/button-builder/releases)
+2. Extract and copy the `custom_components/button_builder` folder to your Home Assistant `config/custom_components/` directory
 3. Restart Home Assistant
-4. Hard refresh your browser
+4. Go to **Settings → Devices & Services → Add Integration**
+5. Search for "Button Builder" and add it
 
->  **Important**: Always hard refresh your browser after updating to clear cached files.
+## Accessing Button Builder
 
----
+After installation, Button Builder appears in your Home Assistant sidebar at
+`/button-builder`. Click it to open the visual designer.
 
-## Uninstalling
+## Upgrading to version 3
 
-### Via HACS
+Version 3 replaces `/button-card-builder`, `/bubble-card-builder`, and
+`/tile-card-builder` with one `/button-builder` panel.
 
-1. Open HACS  Integrations
-2. Find Button Builder
-3. Click the **** menu
-4. Select **Remove**
-5. Go to Settings  Devices & Services
-6. Remove the Button Builder integration
-7. Restart Home Assistant
+1. Update through HACS or replace the manual integration files.
+2. Restart Home Assistant so the old panels are removed and the new panel is registered.
+3. Remove manually pinned sidebar links to the old routes.
+4. Hard-refresh the browser once if an older frontend bundle remains cached.
 
-### Manual
+Existing Bubble Card and Tile Card YAML on dashboards is not changed by the
+upgrade. Only those visual editors were removed from this integration.
 
-1. Remove the integration from Settings  Devices & Services
-2. Delete the `custom_components/button_builder` folder
-3. Restart Home Assistant
+## Troubleshooting
 
----
+### Integration Not Showing
+- Make sure you restarted Home Assistant after installation
+- Make sure Button Builder was added under **Settings → Devices & Services**
+- Check the logs for any errors
+- Verify the folder structure is correct: `config/custom_components/button_builder/`
+- Remove stale manually pinned links to the former v2 routes
 
-## Verification
+### Panel or Preview Looks Outdated
+- Hard-refresh with **Ctrl+Shift+R** (Windows/Linux) or **Cmd+Shift+R** (macOS)
+- Confirm `custom_components/button_builder/manifest.json` shows the expected release version
 
-After installation, verify Button Builder is working:
+### Generated Cards Do Not Render
+- Confirm `custom:button-card` is installed and registered as a Lovelace resource
+- Validate the entity ID and generated YAML in Home Assistant's Manual card editor
 
-1. **Sidebar**: "Button Card Builder", "Bubble Card Builder", and "Tile Card Builder" should appear in the sidebar
-2. **Click any of them**: The visual editor should load
-3. **Check entities**: Your HA entities should be available in the Entity dropdown
-
-If you encounter issues, see the [[Troubleshooting]] page.
+### Entities Not Loading
+- Button Builder needs to connect to Home Assistant's API
+- Check that you're accessing HA through a valid URL (not an IP with mixed content issues)
+- Try refreshing the page
